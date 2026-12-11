@@ -1,0 +1,14 @@
+# Employee Attrition Prediction - Dependencies
+
+# Web Application
+streamlit
+
+# Data Processing
+pandas
+numpy
+
+# Machine Learning
+scikit-learn
+
+# Model Saving and Loading
+joblib
