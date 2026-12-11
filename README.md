@@ -20,3 +20,5 @@ It also displays:
 ### 🖼️ Project Output
 
 ![Employee Attrition Analysis and Prediction Output](Graph%20and%20Output.png)
+Kind Request,
+ For Full Output (See the output video file )
