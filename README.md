@@ -18,7 +18,6 @@ It also displays:
 - Probability of staying.
 
 ### 🖼️ Project Output
-
+ Kind Request,For Full Output (See the output video file )
 ![Employee Attrition Analysis and Prediction Output](Graph%20and%20Output.png)
-Kind Request,
- For Full Output (See the output video file )
+
