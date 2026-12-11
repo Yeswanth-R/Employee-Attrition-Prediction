@@ -1,13 +1,22 @@
-## 📸 Project Screenshots
 
-### 1. Employee Attrition Analysis Dashboard
+## 📸 Project Screenshots & Application Preview
 
-This dashboard presents an overview of employee attrition distribution, department-wise analysis, and model evaluation using a confusion matrix.
+This section highlights the visual outputs of the Employee Attrition Prediction project, including data analysis, department-wise attrition patterns, model evaluation, and the interactive prediction application.
 
-![Employee Attrition Analysis](attrition-analysis.webp)
+### 📊 Employee Attrition Analysis
+The analysis dashboard provides insights into:
+- Employee attrition distribution (Yes/No).
+- Department-wise employee attrition.
+- Model performance through a confusion matrix.
 
-### 2. Employee Attrition Prediction Application
+### 💻 Employee Attrition Prediction System
+The Streamlit application allows users to enter employee details and generate attrition predictions.
 
-An interactive Streamlit application that allows users to enter employee details and receive Machine Learning-based attrition predictions along with prediction probabilities.
+It also displays:
+- Predicted employee attrition status.
+- Probability of attrition.
+- Probability of staying.
 
-![Employee Attrition Prediction](prediction-output.webp)
+### 🖼️ Project Output
+
+![Employee Attrition Analysis and Prediction Output](Graph%20and%20Output.png)
